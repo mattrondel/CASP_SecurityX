@@ -1,0 +1,60 @@
+## MITRE ATT&CK Framework
+
+ATT&CK stands for **Adversarial Tactics, Techniques, and Common Knowledge**. It's a globally accessible knowledge base developed by MITRE that documents how real-world adversaries behave during cyberattacks.
+
+### Core Components
+
+**Tactics** — the *why* (the adversary's goal)
+These are the high-level objectives an attacker tries to achieve, organized into 14 categories:
+
+1. Reconnaissance
+2. Resource Development
+3. Initial Access
+4. Execution
+5. Persistence
+6. Privilege Escalation
+7. Defense Evasion
+8. Credential Access
+9. Discovery
+10. Lateral Movement
+11. Collection
+12. Command & Control (C2)
+13. Exfiltration
+14. Impact
+
+**Techniques** — the *how* (the method used to achieve the tactic)
+Each tactic has multiple techniques. For example, under *Initial Access*, techniques include Phishing, Valid Accounts, and Exploit Public-Facing Application.
+
+**Sub-techniques** — more specific implementations of a technique (e.g., Phishing → Spearphishing Attachment).
+
+---
+
+### Why It Matters for CAS-005
+
+For the CASP+ exam, ATT&CK is relevant to several domains:
+
+- **Threat intelligence** — mapping adversary behavior to known TTPs (Tactics, Techniques, and Procedures)
+- **Detection engineering** — writing detection rules aligned to ATT&CK techniques
+- **Red/Blue teaming** — adversary emulation and gap analysis
+- **Security architecture** — designing controls that address specific ATT&CK techniques
+- **Incident response** — using ATT&CK to classify and understand attacker behavior during an investigation
+
+---
+
+### Key Terms to Know
+
+| Term | Meaning |
+|---|---|
+| **TTPs** | Tactics, Techniques, and Procedures — the attacker's playbook |
+| **ATT&CK Navigator** | A web tool to visualize and layer ATT&CK matrices |
+| **Groups** | Named threat actor groups with mapped techniques (e.g., APT29) |
+| **Software** | Malware/tools mapped to techniques they use |
+| **Mitigations** | Recommended defenses mapped to techniques |
+
+---
+
+### Quick Analogy
+
+Think of ATT&CK like a **periodic table for hacker behavior** — it gives security teams a common language to describe, detect, and defend against attacks based on observed real-world adversary behavior.
+
+The full matrix is available at **attack.mitre.org** and is worth exploring as a study resource.

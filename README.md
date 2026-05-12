@@ -16,6 +16,8 @@ exam objectives:
 
 https://www.comptia.org/en-us/certifications/securityx/
 
+https://examsdigest.com/courses/comptia-securityx-cas-005-v5-practice-exam/
+
 not recommended:
 
 Sybex CASP+ Book – They changed the test bank

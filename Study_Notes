@@ -58,3 +58,93 @@ For the CASP+ exam, ATT&CK is relevant to several domains:
 Think of ATT&CK like a **periodic table for hacker behavior** — it gives security teams a common language to describe, detect, and defend against attacks based on observed real-world adversary behavior.
 
 The full matrix is available at **attack.mitre.org** and is worth exploring as a study resource.
+
+
+Cyber Kill Chain
+
+## Cyber Kill Chain
+
+The Cyber Kill Chain was developed by **Lockheed Martin** and models the stages of a cyberattack from the attacker's perspective. It helps defenders understand, detect, and interrupt attacks at each phase.
+
+The name comes from the military concept of a "kill chain" — breaking any link in the chain stops the attack.
+
+---
+
+### The 7 Stages
+
+**1. Reconnaissance**
+The attacker gathers information about the target before launching the attack.
+- Passive: OSINT, social media, WHOIS lookups
+- Active: port scanning, network enumeration
+- *Defender goal: minimize your attack surface footprint*
+
+**2. Weaponization**
+The attacker creates a deliverable payload (weapon) — typically pairing an exploit with a backdoor/malware.
+- Examples: malicious PDF, weaponized macro in a Word doc, exploit kit
+- *This happens entirely on the attacker's side — hardest stage to detect*
+
+**3. Delivery**
+The weapon is transmitted to the target.
+- Common vectors: phishing email, malicious website, USB drop, watering hole attack
+- *Defender goal: email filtering, web proxies, user awareness training*
+
+**4. Exploitation**
+The payload triggers and exploits a vulnerability on the target system.
+- Examples: browser exploit, unpatched CVE, macro execution
+- *Defender goal: patch management, application whitelisting, EDR*
+
+**5. Installation**
+Malware is installed to maintain access (persistence).
+- Examples: RAT installed, registry run keys, scheduled tasks, rootkits
+- *Defender goal: endpoint protection, integrity monitoring*
+
+**6. Command & Control (C2)**
+The attacker establishes a communication channel back to the compromised system.
+- Examples: beaconing over HTTP/HTTPS, DNS tunneling, IRC
+- *Defender goal: network monitoring, egress filtering, DNS sinkholes*
+
+**7. Actions on Objectives**
+The attacker achieves their actual goal.
+- Examples: data exfiltration, ransomware deployment, lateral movement, destruction
+- *Defender goal: DLP, network segmentation, anomaly detection*
+
+---
+
+### Kill Chain vs. ATT&CK — Know the Difference
+
+| | Cyber Kill Chain | MITRE ATT&CK |
+|---|---|---|
+| **Created by** | Lockheed Martin | MITRE |
+| **Structure** | 7 linear stages | 14 tactics, hundreds of techniques |
+| **Focus** | Attack lifecycle (macro view) | Specific adversary behaviors (granular) |
+| **Best used for** | High-level incident analysis | Detection engineering, threat hunting |
+| **Limitation** | Too linear; doesn't reflect insider threats or living-off-the-land well | More complex to implement |
+
+---
+
+### How They Work Together
+
+In practice, security teams use **both**:
+- Kill Chain gives you the **big picture phase** of an attack
+- ATT&CK gives you the **specific technique** being used within that phase
+
+For example:
+> Kill Chain stage: *Delivery* → ATT&CK technique: *Phishing: Spearphishing Attachment (T1566.001)*
+
+---
+
+### Why It Matters for CAS-005
+
+The CASP+ exam tests you on using these frameworks in **applied scenarios**:
+
+- **Threat modeling** — mapping attack paths using the kill chain
+- **Incident response** — identifying which stage an attack is in
+- **Security architecture** — designing layered defenses (defense-in-depth) that address each stage
+- **Risk analysis** — prioritizing controls based on likely attack vectors
+- **Red/Blue team operations** — emulating attacker behavior across kill chain stages
+
+---
+
+### Key Takeaway
+
+The Kill Chain reinforces a core CASP+ principle: **defenders don't need to stop every stage — breaking any single link in the chain disrupts the attack.** This drives the case for layered security controls (defense-in-depth).
